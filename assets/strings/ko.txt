@@ -1,0 +1,7 @@
+# Waves module text (Korean). Read under the project's assets/strings/ko.txt: a project line with the same key wins.
+@format strings 1
+waves.number = 웨이브 {number}
+waves.starts = {seconds:time} 뒤 시작
+waves.next = 다음 웨이브까지 {seconds:time}
+waves.left = 남은 적: {left}
+waves.done = 모든 웨이브를 막아냈습니다

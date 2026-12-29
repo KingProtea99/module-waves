@@ -1,0 +1,15 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name waves
+version 0.1.0
+engine 0.9.74
+title Enemy waves
+summary Waves of enemies for co-op and survival: who comes, how many, when and where
+category match
+features Waves written as text, no code | More enemies for more players | A break or a time limit between waves | Endless rounds that get harder | Wave, enemies left and countdown HUD
+summary.ko 협동전과 생존전을 위한 적 웨이브: 누가, 얼마나, 언제, 어디서 나올지
+features.ko 코드 없이 글로 쓰는 웨이브 | 인원이 많을수록 늘어나는 적 | 웨이브 사이 쉬는 시간과 제한 시간 | 갈수록 어려워지는 무한 반복 | 웨이브, 남은 적, 카운트다운 표시
+tags spawner survival horde coop
+icon gameplay
+requires sim 0.1
+with matchflow health ai objects

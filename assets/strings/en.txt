@@ -1,0 +1,7 @@
+# Waves module text. Read under the project's assets/strings/en.txt: a project line with the same key wins.
+@format strings 1
+waves.number = Wave {number}
+waves.starts = Starts in {seconds:time}
+waves.next = Next wave in {seconds:time}
+waves.left = Enemies left: {left}
+waves.done = All waves cleared

@@ -1,0 +1,61 @@
+# MealKit UI (hand-written): the wave, the enemies left and the time to the next wave, at the top of the screen (waves module).
+#   use waves modules/waves/ui/waves_hud.ui
+# View model: waves::WavesVm (modules/waves/view/WavesView.h). Text: modules/waves/strings (a project line with the same key wins).
+@format ui 1
+board waves_hud 1920 1080
+  frame waves
+    pos 760 24
+    size 400 hug
+    constraints center top
+    visible open
+    layout column
+    align center
+    gap 8
+    padding 14 24 16 24
+    fill #000000C8
+    radius 12
+    text number
+      key waves.number
+      visible !done
+      fontSize 32
+      color #FFFFFF
+    end
+    text done
+      key waves.done
+      visible done
+      fontSize 32
+      color #8EE59B
+    end
+    text starts
+      key waves.starts
+      visible waiting
+      fontSize 24
+      color #FFD27A
+    end
+    frame bar
+      size fill 10
+      visible enemies
+      fill #FFFFFF22
+      radius 5
+      clip
+      frame left
+        size fill fill
+        widthRatio leftRatio
+        fill #E8604C
+        radius 5
+      end
+    end
+    text left
+      key waves.left
+      visible enemies
+      fontSize 22
+      color #FFFFFF
+    end
+    text next
+      key waves.next
+      visible timed
+      fontSize 22
+      color #FFD27A
+    end
+  end
+end
