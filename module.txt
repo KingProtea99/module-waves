@@ -1,7 +1,7 @@
 # MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
 @format module 1
 name waves
-version 0.1.0
+version 0.1.1
 engine 0.9.74
 title Enemy waves
 summary Waves of enemies for co-op and survival: who comes, how many, when and where

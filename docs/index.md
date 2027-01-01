@@ -225,4 +225,5 @@ A mistake in a file is named with the line of its wave when the match starts, an
 
 ## Version history
 
+- 0.1.1: the game text in Japanese, Chinese (Simplified and Traditional), Spanish, French, German and Brazilian Portuguese (machine translated)
 - 0.1.0: first version
