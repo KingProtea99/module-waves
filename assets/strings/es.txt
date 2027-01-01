@@ -1,0 +1,6 @@
+@format strings 1
+waves.number = Oleada {number}
+waves.starts = Empieza en {seconds:time}
+waves.next = Próxima oleada en {seconds:time}
+waves.left = Enemigos restantes: {left}
+waves.done = Oleadas superadas

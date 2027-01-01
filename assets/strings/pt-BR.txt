@@ -1,0 +1,6 @@
+@format strings 1
+waves.number = Onda {number}
+waves.starts = Começa em {seconds:time}
+waves.next = Próxima onda em {seconds:time}
+waves.left = Inimigos restantes: {left}
+waves.done = Todas as ondas vencidas

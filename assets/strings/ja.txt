@@ -1,0 +1,6 @@
+@format strings 1
+waves.number = ウェーブ {number}
+waves.starts = 開始まで {seconds:time}
+waves.next = 次のウェーブまで {seconds:time}
+waves.left = 残りの敵: {left}
+waves.done = 全ウェーブをクリア
