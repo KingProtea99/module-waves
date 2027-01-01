@@ -1,0 +1,6 @@
+@format strings 1
+waves.number = Vague {number}
+waves.starts = Début dans {seconds:time}
+waves.next = Vague suivante dans {seconds:time}
+waves.left = Ennemis restants : {left}
+waves.done = Toutes les vagues repoussées

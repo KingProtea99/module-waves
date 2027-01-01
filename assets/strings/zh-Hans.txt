@@ -1,0 +1,6 @@
+@format strings 1
+waves.number = 第 {number} 波
+waves.starts = {seconds:time} 后开始
+waves.next = 下一波还有 {seconds:time}
+waves.left = 剩余敌人：{left}
+waves.done = 已击退所有波次
